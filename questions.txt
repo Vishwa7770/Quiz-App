@@ -1,0 +1,24 @@
+What is the capital of France?
+Paris
+London
+Berlin
+Madrid
+1
+Who invented Java?
+James Gosling
+Dennis Ritchie
+Bjarne Stroustrup
+Guido van Rossum
+1
+Which language runs in a web browser?
+Java
+C
+Python
+JavaScript
+4
+what is 2 + 2?
+3
+4
+5
+6
+2
